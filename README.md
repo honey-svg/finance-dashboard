@@ -31,7 +31,7 @@ Ensure you have Node.js v18 or later installed.
 ### 2. Installation Setup
 Clone the repository and install the project dependencies:
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/honey-svg/finance-dashboard
 cd finance-dashboard-backend
 npm install
 ```
