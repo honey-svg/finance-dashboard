@@ -32,7 +32,7 @@ Ensure you have Node.js v18 or later installed.
 Clone the repository and install the project dependencies:
 ```bash
 git clone https://github.com/honey-svg/finance-dashboard
-cd finance-dashboard-backend
+cd finance-dashboard
 npm install
 ```
 
